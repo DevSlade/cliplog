@@ -52,6 +52,8 @@ Look for the clipboard icon in the system tray. Click an entry in its menu to co
 
 The history is plain text on your computer, and **it includes any password you copy**. Use Clear Log in the menu to empty it. Nothing is sent anywhere.
 
+The tool opens with a short intro. On Windows, press any key to skip it. Set `NO_BANNER=1` to turn it off.
+
 ## License
 
 Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. You're welcome to read it and try it, but not to reuse or sell it. See [LICENSE](LICENSE).
